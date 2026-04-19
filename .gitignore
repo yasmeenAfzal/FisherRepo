@@ -1,0 +1,8 @@
+src/data/
+src/.data/
+*.pt
+*.tar.gz
+*.zip
+*.out
+__pycache__/
+*.pyc
