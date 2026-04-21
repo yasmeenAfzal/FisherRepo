@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>PermanentRedirect</Code><Message>The bucket you are attempting to access must be addressed using the specified endpoint. Please send all future requests to this endpoint.</Message><Endpoint>research.metamind.io.s3.amazonaws.com</Endpoint><Bucket>research.metamind.io</Bucket><RequestId>D3NKT22RXYP92Z4Q</RequestId><HostId>EZgF17YxaFFKtg6D53tPVh5zKq4XXZyvqLYMnm9CAxLDLpvoEPJ46HhBt/55pTEVH1LC1ONCb86O4sS67ZJta28iz5Qu3HNr</HostId></Error>
